@@ -2,7 +2,7 @@
 
 Building AI course project
 
-# Summary
+## Summary
 
 This project proposes an AI creative assistant that collaborates with employees to generate ideas, explore alternative perspectives, and develop creative solutions while keeping humans responsible for evaluation and final decisions.
 
